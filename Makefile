@@ -8,7 +8,7 @@ PREFIX	:= /usr/local
 BINDIR	:= $(PREFIX)/bin
 
 all: $(TARGET)
-	clang -std=c99 -O1 -o cauqui cauqui.c
+	clang -std=c99 -O2 -march=native -o cauqui cauqui.c
 
 install: all
 	@mkdir -p $(BINDIR)
