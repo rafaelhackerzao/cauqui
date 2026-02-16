@@ -4,6 +4,8 @@
   <b>cauqui</b>
 </div>
 
+Update: se você ver o código do cauqui.c, vai ver que o programa só tem 2 linhas de código. Eu fiz isso e muito mais coisas que não afetam diretamente o programa, mas sim deixam ele mais leve. Antes ele tinha 34 linhas de código (porque ele não estava obfuscado). Isso fez ele ir de 900 bytes por aí de tamanho, pra só 400! Isso fez ele bem mais leve. Mas obviamente, o código ficou díficil de entender. Pra você querer dar uma olhada no código com clareza, vá para o meu outro repositório cauqui-nao-obfuscado para ver a versão não obfuscada do código fonte.
+
 ---
 
 ## Sobre o cauqui
